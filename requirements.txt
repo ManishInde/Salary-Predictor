@@ -1,5 +1,4 @@
-flask
-flask-cors
-pandas
-scikit-learn
-numpy
+fastapi
+uvicorn
+pandas==3.0.0
+scikit-learn==1.8.0

@@ -1,0 +1,78 @@
+2026-02-22 23:11:25,789 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-02-22 23:11:25,790 - INFO - Response Status: 200
+2026-02-22 23:11:25,949 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-02-22 23:11:25,959 - INFO - Response Status: 200
+2026-02-22 23:11:31,157 - INFO - Request: GET http://127.0.0.1:8000/
+2026-02-22 23:11:31,158 - INFO - Response Status: 404
+2026-02-22 23:11:58,661 - INFO - Request: GET http://127.0.0.1:8000/
+2026-02-22 23:11:58,661 - INFO - Response Status: 404
+2026-02-22 23:13:52,982 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-02-22 23:13:52,982 - INFO - Response Status: 200
+2026-02-22 23:13:53,365 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-02-22 23:13:53,377 - INFO - Response Status: 200
+2026-02-22 23:14:18,874 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:14:18,896 - INFO - Prediction success for 5.0
+2026-02-22 23:14:18,898 - INFO - Response Status: 200
+2026-02-22 23:22:08,083 - INFO - Request: GET http://127.0.0.1:8000/
+2026-02-22 23:22:08,085 - INFO - Response Status: 404
+2026-02-22 23:22:08,163 - INFO - Request: GET http://127.0.0.1:8000/favicon.ico
+2026-02-22 23:22:08,163 - INFO - Response Status: 404
+2026-02-22 23:23:15,240 - INFO - Request: OPTIONS http://127.0.0.1:8000/predict
+2026-02-22 23:23:15,241 - INFO - Response Status: 200
+2026-02-22 23:23:15,263 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:23:15,284 - INFO - Prediction success for 2.0
+2026-02-22 23:23:15,287 - INFO - Response Status: 200
+2026-02-22 23:23:21,946 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:23:21,950 - INFO - Prediction success for 20.0
+2026-02-22 23:23:21,952 - INFO - Response Status: 200
+2026-02-22 23:43:27,126 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:27,138 - INFO - Response status: 401
+2026-02-22 23:43:31,324 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:31,327 - INFO - Response status: 401
+2026-02-22 23:43:31,907 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:31,910 - INFO - Response status: 401
+2026-02-22 23:43:32,074 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:32,077 - INFO - Response status: 401
+2026-02-22 23:43:32,245 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:32,247 - INFO - Response status: 401
+2026-02-22 23:43:32,411 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:32,414 - INFO - Response status: 401
+2026-02-22 23:43:32,606 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:32,608 - INFO - Response status: 401
+2026-02-22 23:43:32,780 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:43:32,782 - INFO - Response status: 401
+2026-02-22 23:45:26,725 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-02-22 23:45:26,727 - INFO - Response status: 200
+2026-02-22 23:45:26,963 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-02-22 23:45:26,977 - INFO - Response status: 200
+2026-02-22 23:45:42,259 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-02-22 23:45:42,260 - INFO - Response status: 200
+2026-02-22 23:45:42,352 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-02-22 23:45:42,352 - INFO - Response status: 200
+2026-02-22 23:51:21,062 - INFO - Request: OPTIONS http://127.0.0.1:8000/predict
+2026-02-22 23:51:21,063 - INFO - Response status: 200
+2026-02-22 23:51:21,091 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:51:21,114 - INFO - Prediction success for Software_Engineer - 5.0
+2026-02-22 23:51:21,116 - INFO - Response status: 200
+2026-02-22 23:51:25,891 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:51:25,900 - INFO - Prediction success for Software_Engineer - 55.0
+2026-02-22 23:51:25,901 - INFO - Response status: 200
+2026-02-22 23:51:27,935 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-22 23:51:27,946 - INFO - Prediction success for Data_Scientist - 55.0
+2026-02-22 23:51:27,948 - INFO - Response status: 200
+2026-02-22 23:53:38,934 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-02-22 23:53:38,935 - INFO - Response status: 200
+2026-02-22 23:53:39,170 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-02-22 23:53:39,277 - INFO - Response status: 200
+2026-02-23 09:24:07,770 - INFO - Request: OPTIONS http://127.0.0.1:8000/predict
+2026-02-23 09:24:07,772 - INFO - Response status: 200
+2026-02-23 09:24:07,800 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-23 09:24:07,848 - INFO - Prediction success for Software_Engineer - 11.0
+2026-02-23 09:24:07,849 - INFO - Response status: 200
+2026-02-23 09:24:14,910 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-23 09:24:14,921 - INFO - Prediction success for Data_Scientist - 1.0
+2026-02-23 09:24:14,922 - INFO - Response status: 200
+2026-02-23 09:28:07,124 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-02-23 09:28:07,125 - INFO - Response status: 200
+2026-02-23 09:28:07,205 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-02-23 09:28:07,228 - INFO - Response status: 200
