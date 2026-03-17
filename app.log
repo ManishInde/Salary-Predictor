@@ -76,3 +76,14 @@
 2026-02-23 09:28:07,125 - INFO - Response status: 200
 2026-02-23 09:28:07,205 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
 2026-02-23 09:28:07,228 - INFO - Response status: 200
+2026-02-23 15:44:05,602 - INFO - Request: GET http://127.0.0.1:8000/docs
+2026-02-23 15:44:05,607 - INFO - Response status: 200
+2026-02-23 15:44:05,707 - INFO - Request: GET http://127.0.0.1:8000/openapi.json
+2026-02-23 15:44:05,737 - INFO - Response status: 200
+2026-02-23 16:04:14,065 - INFO - Request: POST http://127.0.0.1:8000/predict
+2026-02-23 16:04:14,095 - INFO - Response status: 422
+2026-03-17 11:08:01,282 - INFO - Request: OPTIONS http://localhost:8000/predict
+2026-03-17 11:08:01,284 - INFO - Response status: 200
+2026-03-17 11:08:01,304 - INFO - Request: POST http://localhost:8000/predict
+2026-03-17 11:08:01,337 - INFO - Prediction success for Software_Engineer - 6.0
+2026-03-17 11:08:01,338 - INFO - Response status: 200
